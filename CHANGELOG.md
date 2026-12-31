@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.4](https://github.com/seuros/handoff_machines/compare/handoff_machines/v0.8.3...handoff_machines/v0.8.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the lease-machines floor to 0.8.1 and the offset-machines floor to 0.6.1 ([9f50346](https://github.com/seuros/handoff_machines/commit/9f50346c5bec4ad71f198896e85c09da31325436))
+* **deps:** require lease-machines 0.8 and matryona-machines 0.7 ([9275266](https://github.com/seuros/handoff_machines/commit/9275266cf5501d35acc9bec3b9b10253bb7b3526))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a07e547](https://github.com/seuros/handoff_machines/commit/a07e547e1eb878435b3e05115ff8c6f8a78db4b9))
+
 ## [0.8.3](https://github.com/seuros/handoff_machines/compare/handoff_machines/v0.8.2...handoff_machines/v0.8.3) (2026-11-16)
 
 

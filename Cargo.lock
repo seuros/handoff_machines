@@ -81,7 +81,7 @@ checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 
 [[package]]
 name = "handoff-machines"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "lease-machines",
  "matryona-machines",
@@ -91,7 +91,7 @@ dependencies = [
 
 [[package]]
 name = "handoff_machines_native"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "handoff-machines",
  "magnus",
