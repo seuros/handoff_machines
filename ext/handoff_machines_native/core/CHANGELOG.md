@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/seuros/handoff_machines/compare/handoff-machines-v0.8.1...handoff-machines-v0.8.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a07e547](https://github.com/seuros/handoff_machines/commit/a07e547e1eb878435b3e05115ff8c6f8a78db4b9))
+
 ## [0.8.1](https://github.com/seuros/handoff_machines/compare/handoff-machines-v0.8.0...handoff-machines-v0.8.1) (2026-11-16)
 
 
